@@ -1,0 +1,45 @@
+/* NAVIGATION STUFF GOES HERE  */
+#headerWrapper {
+    header {
+        padding: 2rem $gutter;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+}
+
+nav {
+    ul {
+        a {
+            gap: 0.5rem;
+            padding: 0.85rem 0.5rem;
+            img {
+                width: 22px;
+            }
+            span {
+                font-size: 0.8rem;
+            }
+            &:hover {
+                background-color: $secondaryColor;
+            }
+        }
+    }
+}
+
+main {
+    #contact {
+        .contact-info strong {
+            display: inline;
+        }
+    }
+
+    #portfolio {
+        img {
+            width: auto;
+            max-width: 100%;
+            max-height: 180px;
+            display: block;
+            margin: 0 auto 1rem;
+        }
+    }
+}

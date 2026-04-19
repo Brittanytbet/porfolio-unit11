@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"cd 'C:\\\\Users\\\\Britt\\\\OneDrive\\\\Desktop\\\\Github_Files\\\\porfolio-unit11'; Get-Command sass -ErrorAction SilentlyContinue; Get-Command npx -ErrorAction SilentlyContinue\")"
+    ]
+  }
+}
